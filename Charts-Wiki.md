@@ -77,7 +77,7 @@ plt.savefig('hrr_chart.png', dpi=1200)
 
 
 ### Example Output
-[Insert image of HRR chart here]
+![FS1_MOE_hrr_chart](https://github.com/user-attachments/assets/abcdded7-a498-42ee-b7e1-473691304d84)
 
 ## 2. Device (DEVC) Charts
 
@@ -111,7 +111,30 @@ plt.legend()
 
 
 #### Example Output
-[Insert image of pressure chart here]
+corridor visibility:
+
+![FS1_MOE_devc_cc_vis__chart](https://github.com/user-attachments/assets/61a3469d-a417-4869-ae56-efd4a83969f0)
+
+stair temperature:
+
+![FS1_MOE_devc_stair_temp__chart](https://github.com/user-attachments/assets/f0ba0766-b62e-4c67-a527-78ab575dbe89)
+
+stair visibility:
+
+![FS1_MOE_devc_stair_vis__chart](https://github.com/user-attachments/assets/569c1b55-8dc5-46cb-b916-6ec73ece54af)
+
+corridor pressure:
+
+![FS1_MOE_devc_cc_pres__chart](https://github.com/user-attachments/assets/c1d3b4ea-7670-4de7-b0a9-f95f01c8f7e5)
+
+corridor temperature:
+
+![FS1_MOE_devc_cc_temp__chart](https://github.com/user-attachments/assets/58dae57a-0219-4dd5-bea3-df3c36feb11e)
+
+corridor velocity:
+
+![FS1_MOE_devc_cc_vel__chart](https://github.com/user-attachments/assets/9489b2de-6cc7-4cf5-ac58-5276b36bf0fe)
+
 
 ### 2.2 Temperature Charts (Firefighting Scenario)
 
@@ -144,7 +167,14 @@ plt.ylabel('Temperature (°C)')
 plt.legend()
 
 #### Example Output
-[Insert image of temperature chart here]
+![FS3_FSA_2_devc_cc_vel__chart](https://github.com/user-attachments/assets/412fbf6e-522f-495d-a24f-69dfd882045b)
+![FS3_FSA_2_devc_cc_vis__chart](https://github.com/user-attachments/assets/5e36bb8b-27c4-4855-a9f6-49cfcffa1820)
+![FS3_FSA_2_devc_stair_temp__chart](https://github.com/user-attachments/assets/983e2735-0895-49cf-904f-286523dd96bd)
+![FS3_FSA_2_devc_stair_vis__chart](https://github.com/user-attachments/assets/2150d7b9-4c9b-41ab-88fd-eae0e793c8ff)
+![FS3_FSA_2_devc_cc_FSA_temp_2m_chart](https://github.com/user-attachments/assets/84926543-331d-4b4c-b45f-fafb61f90f0f)
+![FS3_FSA_2_devc_cc_FSA_vis__chart](https://github.com/user-attachments/assets/eb53b3fc-6de5-45d2-a412-284c8b8f7f52)
+![FS3_FSA_2_devc_cc_pres__chart](https://github.com/user-attachments/assets/f487bef1-7087-41c6-bdff-db75292b92e4)
+![FS3_FSA_2_devc_cc_temp__chart](https://github.com/user-attachments/assets/ec5b8e2a-db3e-4610-b603-b5124a2da1e6)
 
 ### 2.3 Visibility Charts
 
